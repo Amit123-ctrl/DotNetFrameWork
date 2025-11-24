@@ -1,0 +1,145 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Amit\\source\\repos\\WindowsService1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4FC4E59-2A31-43F4-BD1F-33994F617032}|WindowsService1.csproj|c:\\users\\amit\\source\\repos\\windowsservice1\\installer1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4FC4E59-2A31-43F4-BD1F-33994F617032}|WindowsService1.csproj|solutionrelative:installer1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4FC4E59-2A31-43F4-BD1F-33994F617032}|WindowsService1.csproj|c:\\users\\amit\\source\\repos\\windowsservice1\\installer1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4FC4E59-2A31-43F4-BD1F-33994F617032}|WindowsService1.csproj|solutionrelative:installer1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4FC4E59-2A31-43F4-BD1F-33994F617032}|WindowsService1.csproj|c:\\users\\amit\\source\\repos\\windowsservice1\\installer1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{E4FC4E59-2A31-43F4-BD1F-33994F617032}|WindowsService1.csproj|solutionrelative:installer1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4FC4E59-2A31-43F4-BD1F-33994F617032}|WindowsService1.csproj|C:\\Users\\Amit\\source\\repos\\WindowsService1\\service1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4FC4E59-2A31-43F4-BD1F-33994F617032}|WindowsService1.csproj|solutionrelative:service1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4FC4E59-2A31-43F4-BD1F-33994F617032}|WindowsService1.csproj|C:\\Users\\Amit\\source\\repos\\WindowsService1\\installer1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4FC4E59-2A31-43F4-BD1F-33994F617032}|WindowsService1.csproj|solutionrelative:installer1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4FC4E59-2A31-43F4-BD1F-33994F617032}|WindowsService1.csproj|C:\\Users\\Amit\\source\\repos\\WindowsService1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4FC4E59-2A31-43F4-BD1F-33994F617032}|WindowsService1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4FC4E59-2A31-43F4-BD1F-33994F617032}|WindowsService1.csproj|C:\\Users\\Amit\\source\\repos\\WindowsService1\\service1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4FC4E59-2A31-43F4-BD1F-33994F617032}|WindowsService1.csproj|solutionrelative:service1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Installer1.cs",
+              "DocumentMoniker": "C:\\Users\\Amit\\source\\repos\\WindowsService1\\Installer1.cs",
+              "RelativeDocumentMoniker": "Installer1.cs",
+              "ToolTip": "C:\\Users\\Amit\\source\\repos\\WindowsService1\\Installer1.cs",
+              "RelativeToolTip": "Installer1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:13:43.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Installer1.resx",
+              "DocumentMoniker": "C:\\Users\\Amit\\source\\repos\\WindowsService1\\Installer1.resx",
+              "RelativeDocumentMoniker": "Installer1.resx",
+              "ToolTip": "C:\\Users\\Amit\\source\\repos\\WindowsService1\\Installer1.resx",
+              "RelativeToolTip": "Installer1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-13T05:13:39.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Installer1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Amit\\source\\repos\\WindowsService1\\Installer1.Designer.cs",
+              "RelativeDocumentMoniker": "Installer1.Designer.cs",
+              "ToolTip": "C:\\Users\\Amit\\source\\repos\\WindowsService1\\Installer1.Designer.cs*",
+              "RelativeToolTip": "Installer1.Designer.cs*",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAuwDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T06:28:47.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Amit\\source\\repos\\WindowsService1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Amit\\source\\repos\\WindowsService1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T06:14:01.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Installer1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Amit\\source\\repos\\WindowsService1\\Installer1.cs",
+              "RelativeDocumentMoniker": "Installer1.cs",
+              "ToolTip": "C:\\Users\\Amit\\source\\repos\\WindowsService1\\Installer1.cs [Design]",
+              "RelativeToolTip": "Installer1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T05:51:26.7Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Service1.cs",
+              "DocumentMoniker": "C:\\Users\\Amit\\source\\repos\\WindowsService1\\Service1.cs",
+              "RelativeDocumentMoniker": "Service1.cs",
+              "ToolTip": "C:\\Users\\Amit\\source\\repos\\WindowsService1\\Service1.cs",
+              "RelativeToolTip": "Service1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T05:46:34.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Service1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Amit\\source\\repos\\WindowsService1\\Service1.cs",
+              "RelativeDocumentMoniker": "Service1.cs",
+              "ToolTip": "C:\\Users\\Amit\\source\\repos\\WindowsService1\\Service1.cs [Design]",
+              "RelativeToolTip": "Service1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T05:43:54.506Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

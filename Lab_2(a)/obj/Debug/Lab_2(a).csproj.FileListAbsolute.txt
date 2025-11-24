@@ -1,0 +1,8 @@
+C:\Users\Amit\source\repos\Lab_2(a)\bin\Debug\Lab_2(a).exe.config
+C:\Users\Amit\source\repos\Lab_2(a)\bin\Debug\Lab_2(a).exe
+C:\Users\Amit\source\repos\Lab_2(a)\bin\Debug\Lab_2(a).pdb
+C:\Users\Amit\source\repos\Lab_2(a)\obj\Debug\Lab_2(a).csproj.AssemblyReference.cache
+C:\Users\Amit\source\repos\Lab_2(a)\obj\Debug\Lab_2(a).csproj.CoreCompileInputs.cache
+C:\Users\Amit\source\repos\Lab_2(a)\obj\Debug\Lab_2(a).exe
+C:\Users\Amit\source\repos\Lab_2(a)\obj\Debug\Lab_2(a).pdb
+C:\Users\Amit\source\repos\Lab_2(a)\obj\Debug\Lab_2(a).exe.config

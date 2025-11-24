@@ -1,0 +1,11 @@
+C:\Users\Amit\source\repos\DatabaseConnectivily\bin\Debug\DatabaseConnectivily.exe.config
+C:\Users\Amit\source\repos\DatabaseConnectivily\bin\Debug\DatabaseConnectivily.exe
+C:\Users\Amit\source\repos\DatabaseConnectivily\bin\Debug\DatabaseConnectivily.pdb
+C:\Users\Amit\source\repos\DatabaseConnectivily\obj\Debug\DatabaseConnectivily.csproj.AssemblyReference.cache
+C:\Users\Amit\source\repos\DatabaseConnectivily\obj\Debug\DatabaseConnectivily.Properties.Resources.resources
+C:\Users\Amit\source\repos\DatabaseConnectivily\obj\Debug\DatabaseConnectivily.csproj.GenerateResource.cache
+C:\Users\Amit\source\repos\DatabaseConnectivily\obj\Debug\DatabaseConnectivily.csproj.CoreCompileInputs.cache
+C:\Users\Amit\source\repos\DatabaseConnectivily\obj\Debug\DatabaseConnectivily.exe
+C:\Users\Amit\source\repos\DatabaseConnectivily\obj\Debug\DatabaseConnectivily.pdb
+C:\Users\Amit\source\repos\DatabaseConnectivily\obj\Debug\DatabaseConnectivily.exe.config
+C:\Users\Amit\source\repos\DatabaseConnectivily\obj\Debug\DatabaseConnectivily.Form1.resources

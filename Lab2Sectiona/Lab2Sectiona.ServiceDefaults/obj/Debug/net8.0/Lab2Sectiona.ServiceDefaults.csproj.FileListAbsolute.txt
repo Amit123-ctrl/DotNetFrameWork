@@ -1,0 +1,12 @@
+C:\Users\Amit\source\repos\Lab2Sectiona\Lab2Sectiona.ServiceDefaults\bin\Debug\net8.0\Lab2Sectiona.ServiceDefaults.deps.json
+C:\Users\Amit\source\repos\Lab2Sectiona\Lab2Sectiona.ServiceDefaults\bin\Debug\net8.0\Lab2Sectiona.ServiceDefaults.dll
+C:\Users\Amit\source\repos\Lab2Sectiona\Lab2Sectiona.ServiceDefaults\bin\Debug\net8.0\Lab2Sectiona.ServiceDefaults.pdb
+C:\Users\Amit\source\repos\Lab2Sectiona\Lab2Sectiona.ServiceDefaults\obj\Debug\net8.0\Lab2Sectiona.ServiceDefaults.csproj.AssemblyReference.cache
+C:\Users\Amit\source\repos\Lab2Sectiona\Lab2Sectiona.ServiceDefaults\obj\Debug\net8.0\Lab2Sectiona.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amit\source\repos\Lab2Sectiona\Lab2Sectiona.ServiceDefaults\obj\Debug\net8.0\Lab2Sectiona.ServiceDefaults.AssemblyInfoInputs.cache
+C:\Users\Amit\source\repos\Lab2Sectiona\Lab2Sectiona.ServiceDefaults\obj\Debug\net8.0\Lab2Sectiona.ServiceDefaults.AssemblyInfo.cs
+C:\Users\Amit\source\repos\Lab2Sectiona\Lab2Sectiona.ServiceDefaults\obj\Debug\net8.0\Lab2Sectiona.ServiceDefaults.csproj.CoreCompileInputs.cache
+C:\Users\Amit\source\repos\Lab2Sectiona\Lab2Sectiona.ServiceDefaults\obj\Debug\net8.0\Lab2Sectiona.ServiceDefaults.dll
+C:\Users\Amit\source\repos\Lab2Sectiona\Lab2Sectiona.ServiceDefaults\obj\Debug\net8.0\refint\Lab2Sectiona.ServiceDefaults.dll
+C:\Users\Amit\source\repos\Lab2Sectiona\Lab2Sectiona.ServiceDefaults\obj\Debug\net8.0\Lab2Sectiona.ServiceDefaults.pdb
+C:\Users\Amit\source\repos\Lab2Sectiona\Lab2Sectiona.ServiceDefaults\obj\Debug\net8.0\ref\Lab2Sectiona.ServiceDefaults.dll

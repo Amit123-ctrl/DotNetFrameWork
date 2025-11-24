@@ -1,0 +1,8 @@
+C:\Users\Amit\source\repos\MultiThreading2\bin\Debug\MultiThreading2.exe.config
+C:\Users\Amit\source\repos\MultiThreading2\bin\Debug\MultiThreading2.exe
+C:\Users\Amit\source\repos\MultiThreading2\bin\Debug\MultiThreading2.pdb
+C:\Users\Amit\source\repos\MultiThreading2\obj\Debug\MultiThreading2.csproj.AssemblyReference.cache
+C:\Users\Amit\source\repos\MultiThreading2\obj\Debug\MultiThreading2.csproj.CoreCompileInputs.cache
+C:\Users\Amit\source\repos\MultiThreading2\obj\Debug\MultiThreading2.exe
+C:\Users\Amit\source\repos\MultiThreading2\obj\Debug\MultiThreading2.pdb
+C:\Users\Amit\source\repos\MultiThreading2\obj\Debug\MultiThreading2.exe.config
